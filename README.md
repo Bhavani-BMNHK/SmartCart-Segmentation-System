@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-SmartCart Segmentation System is a mini Machine Learning project that segments customers into different groups based on purchasing behavior. The project demonstrates customer segmentation using clustering techniques.
+SmartCart Segmentation System is a mini Machine Learning project that groups customers based on purchasing behavior using clustering algorithms. The project helps identify customer segments for better business insights and marketing strategies.
 
 ## Technologies Used
 
@@ -10,23 +10,31 @@ SmartCart Segmentation System is a mini Machine Learning project that segments c
 * Pandas
 * NumPy
 * Scikit-learn
+* Matplotlib
 * Jupyter Notebook
+
+## Algorithms Used
+
+* K-Means Clustering
+* Agglomerative Clustering
 
 ## Features
 
 * Data preprocessing
-* Customer segmentation
-* Data visualization
-* Cluster analysis
+* Exploratory Data Analysis (EDA)
+* Customer segmentation using clustering
+* Cluster visualization
+* Comparison of K-Means and Agglomerative Clustering
 
 ## Project Structure
 
-* SmartCart_Segmentation_System.ipynb – Main notebook containing data preprocessing, clustering, and visualization.
+* SmartCart_Segmentation_System.ipynb – Main notebook containing data preprocessing, clustering implementation, visualization, and analysis.
 
 ## Purpose
 
-This project was developed as a mini project to understand customer segmentation and apply Machine Learning techniques to retail data.
+This project was developed as a mini project to understand unsupervised learning techniques and customer segmentation using Machine Learning.
 
 ## Author
 
 **Bhavani MN Houdhkhane**
+
